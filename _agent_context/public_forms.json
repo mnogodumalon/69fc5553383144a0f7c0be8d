@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "standorte",
+      "app_id": "69fc551f7760e5e8a5460856",
+      "path": "/rest/apps/69fc551f7760e5e8a5460856/records",
+      "allowed_fields": [
+        "standort_name",
+        "standort_beschreibung",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "stadt",
+        "land",
+        "geo"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Standorte — Formular"
+    },
+    {
+      "entity": "netzwerke",
+      "app_id": "69fc552a1e8f8cc050352819",
+      "path": "/rest/apps/69fc552a1e8f8cc050352819/records",
+      "allowed_fields": [
+        "netzwerk_name",
+        "netzwerk_beschreibung",
+        "netzwerk_typ",
+        "ip_bereich",
+        "vlan_id",
+        "netzwerk_status",
+        "verantwortlich_vorname",
+        "verantwortlich_nachname",
+        "verantwortlich_email"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Netzwerke — Formular"
+    },
+    {
+      "entity": "geraete",
+      "app_id": "69fc552c5fc2de4d51b038df",
+      "path": "/rest/apps/69fc552c5fc2de4d51b038df/records",
+      "allowed_fields": [
+        "geraet_name",
+        "geraet_typ",
+        "hersteller",
+        "modell",
+        "seriennummer",
+        "ip_adresse",
+        "mac_adresse",
+        "betriebssystem",
+        "geraet_status",
+        "installationsdatum",
+        "geraet_beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Geräte — Formular"
+    },
+    {
+      "entity": "verbindungen",
+      "app_id": "69fc552da337ff645a04970b",
+      "path": "/rest/apps/69fc552da337ff645a04970b/records",
+      "allowed_fields": [
+        "verbindung_name",
+        "verbindung_typ",
+        "bandbreite",
+        "protokoll",
+        "verbindung_status",
+        "verbindung_beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Verbindungen — Formular"
+    }
+  ]
+}

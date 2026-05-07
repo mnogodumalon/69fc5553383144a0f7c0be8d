@@ -1,0 +1,9 @@
+- Standorte (standorte): standort_name[string/text], standort_beschreibung[string/textarea], strasse[string/text], hausnummer[string/text], plz[string/text], stadt[string/text], land[string/text], geo[geo]
+- Netzwerke (netzwerke): netzwerk_name[string/text], netzwerk_beschreibung[string/textarea], netzwerk_typ[lookup/select], ip_bereich[string/text], vlan_id[number], netzwerk_status[lookup/radio], verantwortlich_vorname[string/text], verantwortlich_nachname[string/text], verantwortlich_email[string/email]
+- Geräte (geraete): geraet_name[string/text], geraet_typ[lookup/select], hersteller[string/text], modell[string/text], seriennummer[string/text], ip_adresse[string/text], mac_adresse[string/text], betriebssystem[string/text], geraet_status[lookup/radio], installationsdatum[date/date], netzwerk_ref[applookup/select], standort_ref[applookup/select], geraet_beschreibung[string/textarea]
+  → netzwerk_ref links to app_id 69fc552a1e8f8cc050352819
+  → standort_ref links to app_id 69fc551f7760e5e8a5460856
+- Verbindungen (verbindungen): verbindung_name[string/text], verbindung_typ[lookup/select], bandbreite[string/text], protokoll[string/text], verbindung_status[lookup/radio], quellgeraet[applookup/select], zielgeraet[applookup/select], netzwerk_verbindung_ref[applookup/select], verbindung_beschreibung[string/textarea]
+  → quellgeraet links to app_id 69fc552c5fc2de4d51b038df
+  → zielgeraet links to app_id 69fc552c5fc2de4d51b038df
+  → netzwerk_verbindung_ref links to app_id 69fc552a1e8f8cc050352819
