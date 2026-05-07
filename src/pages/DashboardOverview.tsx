@@ -173,6 +173,30 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* ── Workflow-Navigation ── */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a href="#/intents/geraet-einrichten" className="flex items-center gap-4 bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow no-underline group">
+          <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+            <IconDeviceDesktop size={20} className="text-primary" />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="font-semibold text-sm text-foreground">Gerät einrichten</p>
+            <p className="text-xs text-muted-foreground mt-0.5 truncate">Standort → Netzwerk → Gerät → Verbindungen</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0 group-hover:text-primary transition-colors" />
+        </a>
+        <a href="#/intents/netzwerk-commissioning" className="flex items-center gap-4 bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow no-underline group">
+          <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+            <IconNetwork size={20} className="text-primary" />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="font-semibold text-sm text-foreground">Netzwerk in Betrieb nehmen</p>
+            <p className="text-xs text-muted-foreground mt-0.5 truncate">Standort → Netzwerk anlegen → Geräte → Verbindungen</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0 group-hover:text-primary transition-colors" />
+        </a>
+      </div>
+
       {/* ── KPI Row ── */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <StatCard
